@@ -14,11 +14,11 @@ returns a stable exit code.
 ## Install
 
 ```sh
-cargo install --git https://github.com/piekstra/xfinity-cli
+cargo install --git https://github.com/utilities-toolbelt/xfinity-cli
 ```
 
 Or download a release binary from the
-[Releases](https://github.com/piekstra/xfinity-cli/releases) page. Once
+[Releases](https://github.com/utilities-toolbelt/xfinity-cli/releases) page. Once
 installed, `xfin self-update` upgrades in place.
 
 ## Authenticate
@@ -158,7 +158,7 @@ Or install the `xfinity-cli` plugin from
 command.
 
 **Claude Desktop.** Download `xfin-<version>.mcpb` from the
-[latest release](https://github.com/piekstra/xfinity-cli/releases/latest) and open
+[latest release](https://github.com/utilities-toolbelt/xfinity-cli/releases/latest) and open
 it. It asks for nothing: the bundled `xfin` reads the token your installed `xfin`
 stored. On macOS the bundled binary is a different program to the keychain, so its
 first call raises a keychain prompt for the `piekstra.xfin` item; choose **Always

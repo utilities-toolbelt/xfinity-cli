@@ -8,7 +8,7 @@ use crate::error::AppError;
 
 pub fn run(ctx: &Ctx, args: &SelfUpdateArgs) -> Result<(), AppError> {
     Updater {
-        repo: "piekstra/xfinity-cli".into(),
+        repo: "utilities-toolbelt/xfinity-cli".into(),
         binary: "xfin".into(),
         target: os_arch(),
         current: env!("CARGO_PKG_VERSION").into(),
