@@ -58,7 +58,7 @@ pub fn info(_ctx: &Ctx) -> Result<(), AppError> {
     let info = CliInfo::new(
         "xfin",
         env!("CARGO_PKG_VERSION"),
-        "https://github.com/piekstra/xfinity-cli",
+        "https://github.com/utilities-toolbelt/xfinity-cli",
         AuthInfo {
             required: true,
             method: "browser-session".into(),
