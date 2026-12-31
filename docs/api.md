@@ -203,5 +203,6 @@ xfin api POST BillingInfo/billingSummary --data '{"requestTypes":["CORE"],"metad
 ## Dev note: macOS Keychain prompts
 
 Each plain `cargo build` produces a new binary identity, so macOS Keychain
-re-prompts on the first token read. Build with `make dev` (re-signs with the
-stable `pk-cli-codesign` identity) when exercising keychain-touching commands.
+re-prompts on the first token read. Build with `make dev` (re-signs with an
+Apple Development identity when the keychain has one, else the stable
+`pk-cli-codesign`) when exercising keychain-touching commands.

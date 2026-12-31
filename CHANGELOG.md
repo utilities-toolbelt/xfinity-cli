@@ -4,6 +4,11 @@ All notable changes to `xfinity-cli` are documented here. Newest first. The
 project follows [SemVer](https://semver.org/); breaking changes bump the major
 once we cut 1.0 — until then, minors carry the breaking-change signal.
 
+## 0.10.4 — 2026-12-30
+
+- Built on cli-common v0.60.0, up from v0.29.0: `self-update` re-signs with the Apple Development identity when the keychain has one, so an update no longer brings back a keychain dialog.
+- **A command that nobody watches no longer waits for ever for the keychain.** Without a terminal it ends after 60 seconds with exit 3 (`key_not_read`). Do not run it again at once, since each run raises another dialog: answer the dialog first. `XFIN_KEYCHAIN_WAIT` sets another wait in seconds, `0` for none.
+
 ## 0.10.3 — 2026-11-04
 
 - `xfinity_bills`: a bill's id is its statement date alone, so an id appearing when a bill posts cannot move it in a position cursor. A statement with no date is an upstream error, where it used to fall to its place in the list. `billing statements` keeps its own id.
